@@ -40,7 +40,14 @@
 
   
 <!-- contribution graph -->
-![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mars-yang0&theme=react)
+<div align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mars-yang0&theme=react&hide_border=true&area=true"
+    width="98%"
+    alt="GitHub Activity Graph"
+  />
+</div>
+
 
 <!-- contribution snake -->
 <picture>
